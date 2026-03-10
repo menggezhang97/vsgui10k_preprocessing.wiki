@@ -1,12 +1,12 @@
 ## Thesis Roadmap Checklist
 
 ### Now → 2026.03.27 (First Draft)
-- [ ] Freeze the current baseline line:
+- [x] Freeze the current baseline line:
   - CNN baseline
   - plain patch transformer
   - simple UI baseline
   - patch-memory decoder
-- [ ] Finalize the current experiment narrative
+- [x] Finalize the current experiment narrative
 - [ ] **Define the transition from patch memory to UI memory**
 - [ ] Write the first thesis draft:
   - **problem setting(3tokens definition)**
@@ -59,10 +59,10 @@
 
 ## Fixed Main Route
 
-- [ ] CNN baseline → validate basic task learnability
-- [ ] Plain patch transformer → validate natural patch-token representation
-- [ ] Simple UI baseline → validate coarse UI-token signal
-- [ ] Patch-memory decoder → validate explicit decoder-style structure
+- [x] CNN baseline → validate basic task learnability
+- [x] Plain patch transformer → validate natural patch-token representation
+- [x] Simple UI baseline → validate coarse UI-token signal
+- [x] Patch-memory decoder → validate explicit decoder-style structure
 - [ ] Coarse UI-memory decoder → transfer the decoder framework into UI memory space
 - [ ] Refined UI mapping → improve the UI representation itself
 - [ ] Refined UI-memory decoder comparison → validate whether better UI mapping improves the same model framework
@@ -71,7 +71,7 @@
 
 ## Current Principle
 
-- [ ] Keep the decoder structure as consistent as possible across patch memory and UI memory
-- [ ] Treat coarse UI mapping as a temporary transition step
-- [ ] Treat refined UI mapping as a required next-stage task
-- [ ] Keep evaluation and checkpoint logic consistent across all main experiments
+- Keep the decoder structure as consistent as possible across patch memory and UI memory
+- Treat coarse UI mapping as a temporary transition step
+- Treat refined UI mapping as a required next-stage task
+- Keep evaluation and checkpoint logic consistent across all main experiments
