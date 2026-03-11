@@ -37,10 +37,10 @@ Its role is to validate the architectural direction of the final model before re
 Same configs of: 12k train samples/2k val samples/ 2k test samples, 5 epochs (quick training limited by speed)
 
 Norm Mean/Median, Pixel Mean/Median -> next-fixation prediction acc
-measure how close the predicted next fixation is to the ground-truth next fixation, in normalized space and segmentation-pixel space
+- measure how close the predicted next fixation is to the ground-truth next fixation, in normalized space and segmentation-pixel space
 
 Target bbox hit_rate -> target region hit/success
-measure whether the predicted fixation falls inside the target bounding box (or an expanded version of it). Higher values are better
+- measure whether the predicted fixation falls inside the target bounding box (or an expanded version of it). Higher values are better
 
 | Model | Norm Mean ↓ | Norm Median ↓ | Pixel Mean ↓ | Pixel Median ↓ | Hit@1.0 ↑ | Hit@1.5 ↑ | Hit@2.0 ↑ | Hit@3.0 ↑ |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
