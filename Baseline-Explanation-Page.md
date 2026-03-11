@@ -50,6 +50,7 @@ Same configs of: 12k train samples/2k val samples/ 2k test samples, 5 epochs (qu
 - keep the decoder structure,
 - replace natural patch memory with coarse UI memory,
 - and later compare coarse vs refined UI mapping under the same framework,
+- block the evaluation metrics including the pred_scanpath,
 ### Core Training: 
 - refine decoder formula definition including 3 tokens and memory + latent search state,
 - implement prediction head based on UI element and build the generator,
