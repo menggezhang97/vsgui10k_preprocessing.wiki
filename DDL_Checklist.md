@@ -9,7 +9,7 @@
 - [x] Finalize the current experiment narrative
 - [ ] **Define the transition from patch memory to UI memory**
 - [ ] Write the first thesis draft:
-  - **problem setting(3tokens definition)**
+  - **problem setting(3tokens definition: patch tokens -> UI tokens etc.)**
   - **decoder progress(memory + latent)**
   - preprocessing summary
   - baseline route
