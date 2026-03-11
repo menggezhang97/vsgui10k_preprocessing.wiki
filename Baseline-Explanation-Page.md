@@ -11,7 +11,7 @@ We currently use four baselines, moving progressively from raw image space to st
 | Aspect | Plain Patch Transformer | Patch-Memory Decoder |
 |---|---|---|
 | **Input** | image + history + cue | image + history + cue |
-| **Task / Cue** | `cue_id -> cue embedding -> cue token` | `cue_id -> cue embedding -> task token` |
+| **Task / Cue** | `cue_id -> cue embedding -> task token` | `cue_id -> cue embedding -> task token` |
 | **Image branch** | `image -> ViT patch embed -> patch tokens` | `image -> ViT patch embed -> patch proj -> memory MLP -> cue-conditioned memory -> memory transformer -> patch memory` |
 | **History branch** | `history -> 2-layer MLP -> history tokens` | `history -> 2-layer MLP -> positional embedding -> masked history transformer -> history query sequence` |
 | **Fusion style** | `cue token + history tokens + patch tokens -> concatenation` | `task-conditioned history query sequence -> cross-attend -> scene-task memory` |
