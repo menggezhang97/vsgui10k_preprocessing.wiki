@@ -3,7 +3,7 @@
 We currently use four baselines, moving progressively from raw image space to structure-aware scene modelling:
 
 ## Route of baseline
-1. **CNN baseline** → validate basic task learnability  
+1. **CNN baseline** → validate **basic task** learnability  
 Uses the full GUI image, fixation history, and cue to predict the next fixation.  
 Confirm that the task is learnable from image + history + task condition.
 
