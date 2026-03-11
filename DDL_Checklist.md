@@ -7,6 +7,7 @@
   - simple UI baseline
   - patch-memory decoder
 - [x] Finalize the current experiment narrative
+- [ ] More training of current patch-memory model to check the decoder
 - [ ] **Define the transition from patch memory to UI memory**
 - [ ] Write the first thesis draft:
   - **problem setting(3tokens definition: patch tokens -> UI tokens etc.)**
