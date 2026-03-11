@@ -6,6 +6,22 @@ We currently use four baselines, moving progressively from raw image space to st
 - **Simple UI-sequence baseline**
 - **Patch-memory decoder baseline**
 
+
+## Natural Patch Baseline Comparison
+| Aspect | Plain Patch Transformer | Patch-Memory Decoder |
+|---|---|---|
+| **Input** | image + history + cue | image + history + cue |
+| **Task / Cue** | `cue_id -> cue embedding -> cue token` | `cue_id -> cue embedding -> task token` |
+| **Image branch** | `image -> ViT patch embed -> patch tokens` | `image -> ViT patch embed -> patch proj -> memory MLP -> cue-conditioned memory -> memory transformer -> patch memory` |
+| **History branch** | `history -> 2-layer MLP -> history tokens` | `history -> 2-layer MLP -> positional embedding -> masked history transformer -> history query sequence` |
+| **Fusion style** | `cue token + history tokens + patch tokens -> concatenation` | `task-conditioned history query sequence -> cross-attend -> scene-task memory` |
+| **Main interaction** | `shared transformer encoder fusion` | `explicit cross-attention (query = history, key/value = patch memory)` |
+| **State representation** | no explicit search state | explicit updated search state after cross-attention |
+| **Readout** | take fused cue token output | pool attended history sequence into search state |
+| **Prediction head** | `fused cue token -> MLP head -> pred_xy` | `updated search state -> MLP head -> pred_xy` |
+| **Architecture type** | simple encoder-only fusion | decoder-style structured interaction |
+| **Pred_xy Formula**| Head( Encoder( [cue ; history ; patches] )[cue_position] )| Head( Encoder( [cue ; history ; patches] )[cue_position] )|
+
 ## Roles of each baseline
 **CNN baseline**  
 Uses the full GUI image, fixation history, and cue to predict the next fixation.  
